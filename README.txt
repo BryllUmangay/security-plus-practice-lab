@@ -94,3 +94,4 @@ icon.svg                           App icon
 Security-Plus-Practice-Lab-Standalone.html   Single-file local version
 questions.json / pbqs.json / flashcards.json  Editable content source data
 build_data.py                      Question data generator/source
+Trigger GitHub Pages rebuild
