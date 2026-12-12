@@ -1,0 +1,14 @@
+VERSION 2.0 — EXPANDED EXAM SIMULATOR
+
+Added:
+- Expanded question bank from the starter app to 327 original MCQs.
+- Beginner, Intermediate, and Advanced question variants.
+- Domain and difficulty filters.
+- Randomized 90-question, 90-minute mock MCQ exam with weighted domain allocation.
+- 15 PBQ-style scenario simulations with task-level partial credit.
+- 60 flashcards with known / review / unseen tracking.
+- Bookmarking for individual questions.
+- Domain, difficulty, accuracy, and recent-activity reports.
+- Local progress export and reset.
+- Responsive phone layout, PWA installation, and offline shell cache.
+- Standalone single-file HTML build.
